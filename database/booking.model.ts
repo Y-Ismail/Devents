@@ -1,5 +1,5 @@
 import mongoose, { Document, Model, Schema, Types } from "mongoose";
-import { Event } from "./event.model";
+import  Event  from "./event.model";
 
 export interface IBooking extends Document {
   eventId: Types.ObjectId;
